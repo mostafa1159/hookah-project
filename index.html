@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hookah | هوكا - تجربة شيشة وطعام فاخرة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="embers"></canvas>
+
+<header id="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="34" height="34">
+          <circle cx="20" cy="20" r="19" fill="none" stroke="var(--gold)" stroke-width="1.4"/>
+          <path d="M11 20.5 L17 27 L29 13" fill="none" stroke="var(--gold)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-en">Hookah</span>
+        <span class="brand-ar">هوكا</span>
+      </span>
+    </div>
+
+    <nav id="site-nav">
+      <a href="#home" class="nav-link">الرئيسية</a>
+      <a href="#menu" class="nav-link">القائمة</a>
+      <a href="#address" class="nav-link">العنوان</a>
+      <a href="#contact" class="nav-link">تواصل معنا</a>
+    </nav>
+
+    <button id="nav-toggle" aria-label="فتح القائمة">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-media">
+      <img src="https://images.pexels.com/photos/18452312/pexels-photo-18452312.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="أرجيلة هوكا في جو ليلي فاخر">
+      <div class="hero-veil"></div>
+    </div>
+    <div class="hero-content">
+      <p class="eyebrow">الشيخ زايد &middot; مول إسبانا بلازا</p>
+      <h1>هوكا</h1>
+      <p class="hero-sub">حيث تلتقي نفحة الدخان الذهبي بأصالة المذاق الشرقي، في تجربة لا تُنسى</p>
+      <a href="#menu" class="cta">استعرض القائمة</a>
+    </div>
+    <div class="scroll-hint" aria-hidden="true">
+      <span></span>
+    </div>
+  </section>
+
+  <div class="content-wrap">
+
+    <!-- MENU (ASIDE) -->
+    <aside id="menu" class="menu">
+      <div class="menu-heading">
+        <p class="eyebrow">قائمتنا</p>
+        <h2>مأكولات ومشروبات هوكا</h2>
+        <div class="divider" aria-hidden="true"></div>
+      </div>
+
+      <!-- SHISHA -->
+      <section class="menu-group reveal" aria-labelledby="cat-shisha">
+        <h3 id="cat-shisha" class="menu-group-title">الشيشة</h3>
+        <div class="menu-grid">
+          <article class="menu-card">
+            <img loading="lazy" src="https://images.pexels.com/photos/17681854/pexels-photo-17681854.jpeg?auto=compress&cs=tinysrgb&w=500" alt="شيشة تفاح كلاسيك">
+            <div class="menu-card-body">
+              <h4>تفاح كلاسيك</h4>
+              <p class="desc">تبغ التفاح الأصلي مع رأس فاكهة طازجة</p>
+              <span class="price">$28</span>
+            </div>
+          </article>
+          <article class="menu-card">
+            <img loading="lazy" src="https://images.pexels.com/photos/9265217/pexels-photo-9265217.jpeg?auto=compress&cs=tinysrgb&w=500" alt="شيشة ذهبية بالفواكه">
+            <div class="menu-card-body">
+              <h4>الذهبية الملكية</h4>
+              <p class="desc">تشكيلة فواكه موسمية وعسل ونعناع بلدي</p>
+              <span class="price">$45</span>
+            </div>
+          </article>
+          <article class="menu-card">
+            <img loading="lazy" src="https://images.pexels.com/photos/4394592/pexels-photo-4394592.jpeg?auto=compress&cs=tinysrgb&w=500" alt="شيشة عنب بالنعناع">
+            <div class="menu-card-body">
+              <h4>عنب ونعناع</h4>
+              <p class="desc">مزيج العنب الأزرق مع نعناع منعش</p>
+              <span class="price">$32</span>
+            </div>
+          </article>
+          <article class="menu-card">
+            <img loading="lazy" src="https://images.pexels.com/photos/35688051/pexels-photo-35688051.jpeg?auto=compress&cs=tinysrgb&w=500" alt="شيشة كليوباترا الخاصة">
+            <div class="menu-card-body">
+              <h4>كليوباترا سبيشال</h4>
+              <p class="desc">توليفة سرّية بفحم طبيعي وبخور عنبر</p>
+              <span class="price">$60</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- FOOD -->
+      <section class="menu-group reveal" aria-labelledby="cat-food">
+        <h3 id="cat-food" class="menu-group-title">المأكولات</h3>
+        <div class="menu-grid">
+          <article class="menu-card">
+            <img loading="lazy" src="https://images.pexels.com/photos/3997609/pexels-photo-3997609.jpeg?auto=compress&cs=tinysrgb&w=500" alt="ريب آي مشوي على الفحم">
+            <div class="menu-card-body">
+              <h4>ريب آي على الفحم</h4>
+              <p class="desc">قطعة لحم واغيو مشوية ببطء مع صوص الحمم</p>
+              <span class="price">$95</span>
+            </div>
+          </article>
+          <article class="menu-card">
+            <img loading="lazy" src="https://images.pexels.com/photos/1639558/pexels-photo-1639558.jpeg?auto=compress&cs=tinysrgb&w=500" alt="مشاوري هوكا الملكي">
+            <div class="menu-card-body">
+              <h4>مشاوري هوكا الملكي</h4>
+              <p class="desc">تشكيلة كباب وكفتة ودجاج فحم مع أرز بالمكسرات</p>
+              <span class="price">$68</span>
+            </div>
+          </article>
+          <article class="menu-card">
+            <img loading="lazy" src="https://images.pexels.com/photos/236887/pexels-photo-236887.jpeg?auto=compress&cs=tinysrgb&w=500" alt="ديك رومي روتيسيري">
+            <div class="menu-card-body">
+              <h4>روتيسيري ذهبي</h4>
+              <p class="desc">لحم متبل يُشوى ببطء على البخار الحطبي</p>
+              <span class="price">$58</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- FETEER -->
+      <section class="menu-group reveal" aria-labelledby="cat-feteer">
+        <h3 id="cat-feteer" class="menu-group-title">الفطير</h3>
+        <div class="menu-grid">
+          <article class="menu-card">
+            <img loading="lazy" src="https://images.pexels.com/photos/1117862/pexels-photo-1117862.jpeg?auto=compress&cs=tinysrgb&w=500" alt="فطير مشلتت كلاسيك">
+            <div class="menu-card-body">
+              <h4>فطير مشلتت كلاسيك</h4>
+              <p class="desc">طبقات رقيقة من العجين بالسمن البلدي والعسل</p>
+              <span class="price">$22</span>
+            </div>
+          </article>
+          <article class="menu-card">
+            <img loading="lazy" src="https://images.pexels.com/photos/12737919/pexels-photo-12737919.jpeg?auto=compress&cs=tinysrgb&w=500" alt="فطير بالجبن والعسل">
+            <div class="menu-card-body">
+              <h4>جبن وعسل ملكي</h4>
+              <p class="desc">جبنة قرشة مذابة وعسل نحل جبلي</p>
+              <span class="price">$25</span>
+            </div>
+          </article>
+          <article class="menu-card">
+            <img loading="lazy" src="https://images.pexels.com/photos/33863999/pexels-photo-33863999.jpeg?auto=compress&cs=tinysrgb&w=500" alt="فطير نوتيلا وفستق">
+            <div class="menu-card-body">
+              <h4>نوتيلا وفستق حلبي</h4>
+              <p class="desc">حشوة نوتيلا غنية مع فستق مجروش وقشطة</p>
+              <span class="price">$28</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- DRINKS -->
+      <section class="menu-group reveal" aria-labelledby="cat-drinks">
+        <h3 id="cat-drinks" class="menu-group-title">المشروبات</h3>
+        <div class="menu-grid">
+          <article class="menu-card">
+            <img loading="lazy" src="https://images.pexels.com/photos/3410323/pexels-photo-3410323.jpeg?auto=compress&cs=tinysrgb&w=500" alt="موكتيل روبي بيري">
+            <div class="menu-card-body">
+              <h4>روبي بيري</h4>
+              <p class="desc">فراولة وتوت بري مع لمسة ليمون منعشة</p>
+              <span class="price">$18</span>
+            </div>
+          </article>
+          <article class="menu-card">
+            <img loading="lazy" src="https://images.pexels.com/photos/19523851/pexels-photo-19523851.jpeg?auto=compress&cs=tinysrgb&w=500" alt="بطيخ ونعناع مثلج">
+            <div class="menu-card-body">
+              <h4>بطيخ ونعناع مثلج</h4>
+              <p class="desc">عصير بطيخ طبيعي مع أوراق نعناع بلدي</p>
+              <span class="price">$14</span>
+            </div>
+          </article>
+          <article class="menu-card">
+            <img loading="lazy" src="https://images.pexels.com/photos/8215115/pexels-photo-8215115.jpeg?auto=compress&cs=tinysrgb&w=500" alt="مانجو رويال">
+            <div class="menu-card-body">
+              <h4>مانجو رويال</h4>
+              <p class="desc">مانجو مصري بالكريمة وقطع فانيليا</p>
+              <span class="price">$16</span>
+            </div>
+          </article>
+        </div>
+      </section>
+    </aside>
+
+    <!-- ABOUT / DESCRIPTION -->
+    <article class="about-wrap">
+      <section id="about" class="about reveal">
+        <div class="about-media">
+          <img src="https://images.pexels.com/photos/6662510/pexels-photo-6662510.jpeg?auto=compress&cs=tinysrgb&w=900" alt="أجواء مطعم هوكا الداخلية">
+        </div>
+        <div class="about-text">
+          <p class="eyebrow">من نحن</p>
+          <h2>عن هوكا</h2>
+          <p>
+            في قلب الشيخ زايد، يقدّم مطعم "هوكا" تجربة استثنائية تجمع بين عبق الشرق وفخامة الحاضر.
+            من طبقات الفطير الذهبية إلى نفحات الشيشة العطرة ولحوم مشوية بعناية على الفحم،
+            كل تفصيلة في هوكا مصمَّمة لتُشعرك بالراحة والتميز في آنٍ واحد.
+            نستقبلكم في أجواء هادئة وأنيقة، مثالية للسهرات الخاصة واللقاءات العائلية.
+          </p>
+        </div>
+      </section>
+
+      <section id="address" class="address reveal">
+        <p class="eyebrow">موقعنا</p>
+        <h2>العنوان</h2>
+        <div class="divider" aria-hidden="true"></div>
+        <p class="address-line">
+          الشيخ زايد، على طريق وصلة دهشور، مول إسبانا بلازا، الجيزة، مصر
+        </p>
+        <p class="hours">يوميًا من الساعة ٤ عصرًا حتى ٢ بعد منتصف الليل</p>
+      </section>
+    </article>
+
+  </div>
+
+</main>
+
+<footer id="contact">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="brand-en">Hookah</span>
+      <span class="brand-ar">هوكا</span>
+    </div>
+    <p class="footer-address">الشيخ زايد &mdash; على وصلة دهشور &mdash; مول إسبانا بلازا &mdash; الجيزة</p>
+    <p class="footer-phone">هاتف الحجز: <a href="tel:+201098234671">+20 109 823 4671</a></p>
+    <div class="divider" aria-hidden="true"></div>
+    <p class="footer-copy">© 2026 مطعم هوكا. جميع الحقوق محفوظة.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
